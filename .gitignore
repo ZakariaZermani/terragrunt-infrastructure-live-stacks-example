@@ -25,3 +25,7 @@ out/
 # Lambda deployment packages
 *.zip
 bootstrap
+
+## Local environment files
+secret.txt
+export.txt
